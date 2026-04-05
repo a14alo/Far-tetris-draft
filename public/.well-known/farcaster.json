@@ -1,0 +1,31 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "Crypto Tetris",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_b39a9ea0-36a8-4400-bf56-43079d5a8075-HJn0oFN84zJKK73Y58rcBUE663NIyX",
+    "homeUrl": "https://gray-reach-299.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_b39a9ea0-36a8-4400-bf56-43079d5a8075-HJn0oFN84zJKK73Y58rcBUE663NIyX",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "Crypto Tetris",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_b39a9ea0-36a8-4400-bf56-43079d5a8075-HJn0oFN84zJKK73Y58rcBUE663NIyX"
+  },
+  "baseBuilder": {
+    "allowedAddresses": [
+      ""
+    ]
+  },
+  "accountAssociation": {
+    "header": "eyJmaWQiOjQ1MTE5MSwidHlwZSI6ImF1dGgiLCJrZXkiOiIweDZmNDBDRWY3NTc0QkQzODI1MzYwNjhEYmVCMmQ1QjU2MjhiZEZhQTYifQ",
+    "payload": "eyJkb21haW4iOiJncmF5LXJlYWNoLTI5OS5hcHAub2hhcmEuYWkifQ",
+    "signature": "oliHGbLNCSNYAV97kH25VmQEL8Bf6wL+XTkqK54RsHdknJEMoPEOZSFCwtQnvhxtuQfSAWEK4sIETb+9s6533xw="
+  }
+}
